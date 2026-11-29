@@ -36,6 +36,8 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
   splashscreen: ^3.0.0
+  phone_form_field: ^12.0.8
+  flutter_otp_verification: ^1.0.0
 
 dev_dependencies:
   flutter_test:
