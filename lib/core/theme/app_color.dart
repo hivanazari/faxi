@@ -10,14 +10,14 @@ abstract final class AppColor {
   static const Color lightSurface = Color(0xFFFFFFFF);
   static const Color lightText = Color(0xFF151A2B);
   static const Color lightTextSecondary = Color(0xFF747B8C);
-  static const Color lightTextBorder = Color(0xFFE5E7EB);
+  static const Color lightBorder = Color(0xFFE5E7EB);
   //Dark Theme
   static const Color darkBackground = Color(0xFF080B16);
   static const Color darkSurface = Color(0xFF151A28);
   static const Color darkSurfaceElevated = Color(0xFF20263A);
   static const Color darkText = Color(0xFFF7F7FA);
   static const Color darkTextSecondary = Color(0xFFA7AEC0);
-  static const Color darkTextBorder = Color(0xFF30384F);
+  static const Color darkBorder = Color(0xFF30384F);
   //Status Colors
   static const Color success = Color(0xFF22C55E);
   static const Color error = Color(0xFFEF4444);
