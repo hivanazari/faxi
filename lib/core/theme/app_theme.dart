@@ -19,7 +19,7 @@ abstract final class AppTheme {
       appBarTheme: const AppBarTheme(
         backgroundColor: AppColor.lightBackground,
         foregroundColor: AppColor.lightText,
-        elevation: 0,
+        elevation: 14,
         centerTitle: true,
       ),
       cardColor: AppColor.lightSurface,
